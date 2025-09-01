@@ -1,70 +1,35 @@
-# Getting Started with Create React App
+# 🎥 Video Chat & Binge-Watch Together Platform  
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A **real-time communication and media-sharing platform** that allows users to **video chat** while **watching movies or videos together in sync**. The app combines the fun of a movie night with the convenience of a video call, making virtual hangouts more interactive and personal.  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features  
 
-### `npm start`
+- 🔗 **Real-Time Video Chat** – High-quality, low-latency calls powered by WebRTC & Socket.io  
+- 🎬 **Binge-Watch Together** – Synchronize play, pause, and seek so everyone watches at the same time  
+- 💬 **Live Chat & Reactions** – Send text messages and quick reactions during calls  
+- 📱 **Responsive UI** – Works seamlessly on desktop and mobile  
+- 🌐 **Low Bandwidth Optimization** – Adaptive video quality for smooth experience on slow networks  
+- 🛠 **Scalable** – Supports multiple rooms for group or private watch sessions  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🏗️ Tech Stack  
 
-### `npm test`
+**Frontend:**  
+- React.js  
+- CSS (UI styling)  
+- WebRTC (video calls)  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Backend:**  
+- Node.js + Express  
+- Socket.io (real-time signaling)  
 
-### `npm run build`
+**Database (optional for persistence):**  
+- MongoDB  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📂 Folder Structure  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
